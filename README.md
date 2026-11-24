@@ -1,37 +1,37 @@
 # MP3-to-SRT
 
-**Status:** ✅ Abgeschlossen (Lernprojekt)
+**Status:** ✅ Completed (learning project)
 
-Kleine Desktop-App, die MP3-, WAV- oder M4A-Dateien in SRT-Untertitel mit einem Wort pro Zeitstempel umwandelt (Python, Whisper, Tkinter). Zum Lernen gedacht, nicht für den Produktivbetrieb.
+Small desktop app that converts MP3, WAV or M4A files into SRT subtitles with one word per timestamp (Python, Whisper, Tkinter). Meant for learning, not for production use.
 
-**Name:** Der Name sagt, was es tut: MP3 rein, SRT raus.
-
----
-
-## Nutzung
-
-1. Python 3 und die Pakete `whisper` und `srt` installieren (optional `pydub`).
-2. `python MP3_to_SRT.py` starten.
-3. Audiodatei und Ausgabeordner wählen, SRT erzeugen.
-
-Die Genauigkeit hängt vom Whisper-Modell und der Audioqualität ab. Satzzeichen und Sonderzeichen werden aus den Wörtern entfernt.
+**Name:** The name says what it does: MP3 in, SRT out.
 
 ---
 
-## Repo-Struktur
+## Usage
+
+1. Install Python 3 and the packages `whisper` and `srt` (optionally `pydub`).
+2. Run `python MP3_to_SRT.py`.
+3. Pick an audio file and an output folder, then generate the SRT.
+
+Accuracy depends on the Whisper model and the audio quality. Punctuation and special characters are stripped from the words.
+
+---
+
+## Repo structure
 
 ```
-MP3_to_SRT.py   die ganze App
+MP3_to_SRT.py   the whole app
 ```
 
 ---
 
-## Datenschutz
+## Privacy
 
-Läuft komplett lokal, ohne Backend.
+Runs completely locally, no backend.
 
 ---
 
-## Lizenz
+## License
 
 [MIT](LICENSE)
